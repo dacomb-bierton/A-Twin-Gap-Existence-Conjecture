@@ -52,6 +52,10 @@ Generate another 5 steps? [y/N]
 ```bash
 python visualiser.py twin_gap_chain.csv
 ```
+![Twin-Gap Constructive Process](twin_gap_viz.png)
+
+*Growth of \( t \), productive gap size, and the decay of \( d(t)/t \).*
+
 
 ## Related work
 
