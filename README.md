@@ -62,8 +62,6 @@ python visualiser.py twin_gap_chain.csv
 - Dacomb Bierton. *A Twin-Prime Propagation Conjecture*. Zenodo, August 2026.  
   https://doi.org/10.5281/zenodo.22040225
 
-- Dacomb Bierton. *A Twin-Gap Existence Conjecture*. Zenodo, August 2026.
-
 ## Licence
 
 This work is licensed under CC BY 4.0.  
