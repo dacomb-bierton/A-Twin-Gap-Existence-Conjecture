@@ -1,6 +1,3 @@
-# A-Twin-Gap-Existence-Conjecture
-A Twin-Gap Existence Conjecture — constructive process on lower twin primes. Defines productive gaps and conjectures d(t) = o(t), implying infinitely many twin primes if true.
-
 # Twin-Gap Constructive Generator
 
 Python tools supporting the **Twin-Gap Existence Conjecture**.
@@ -32,3 +29,36 @@ If true, the associated map \(G(t) = 2t + d(t) + 1\) produces infinitely many tw
 pip install gmpy2 matplotlib numpy
 # or
 pip install sympy matplotlib numpy
+```
+
+## Usage
+
+### Generator
+
+```bash
+python final.py --start 5 --steps 20 --theta 0.6 --out twin_gap_chain.csv
+```
+
+After the initial batch the script prompts:
+
+```
+Generate another 5 steps? [y/N]
+```
+
+### Visualiser
+
+```bash
+python visualiser.py twin_gap_chain.csv
+```
+
+## Related work
+
+- Dacomb Bierton. *A Twin-Prime Propagation Conjecture*. Zenodo, August 2026.  
+  https://doi.org/10.5281/zenodo.22040225
+
+- Dacomb Bierton. *A Twin-Gap Existence Conjecture*. Zenodo, August 2026.
+
+## Licence
+
+This work is licensed under CC BY 4.0.  
+See `LICENSE` for the full text.
