@@ -1,5 +1,7 @@
 # Twin-Gap Constructive Generator
 
+[![DOI](https://zenodo.org/badge/1342889594.svg)](https://doi.org/10.5281/zenodo.22058546)
+
 Python tools supporting the **Twin-Gap Existence Conjecture**.
 
 This repository contains two scripts:
